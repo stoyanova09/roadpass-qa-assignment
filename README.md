@@ -11,4 +11,5 @@ At this stage, my strongest experience is in manual testing, test planning, and 
 Thank you for the opportunity to complete this assignment - I enjoyed working through the scenarios and applying both my QA mindset and technical learning.
 
 Kind Regards, 
+
 Simona Stoyanova
